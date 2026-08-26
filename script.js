@@ -29,10 +29,25 @@
     // duração fica 0 pra sempre nos vídeos que carregam rápido.
     if (video.readyState >= 1 && video.duration) duration = video.duration;
 
+    // Safari/iOS: setar currentTime sozinho não redesenha o frame se o
+    // vídeo nunca tiver sido "aceso" com play() — fica congelado (ou nem
+    // aparece). Chamar play()+pause() imediatamente resolve os dois
+    // problemas de uma vez: força o iOS a começar a carregar os dados
+    // (preload="auto" sozinho é ignorado no iOS) e habilita o currentTime
+    // a redesenhar depois. É seguro porque o vídeo já está muted.
+    function primeVideo() {
+      video.muted = true; // reforça via JS — alguns iOS só respeitam o play() programático assim
+      var p = video.play();
+      if (p && p.catch) p.catch(function () {});
+      video.pause();
+    }
+    primeVideo();
+
     function markReady() {
       if (ready) return;
       ready = true;
       duration = video.duration || 0;
+      primeVideo(); // repete: no primeiro disparo o vídeo pode não ter tido dados suficientes ainda
       video.classList.add('is-ready');
       if (loader) loader.classList.add('is-gone');
       if (footerbar) footerbar.classList.add('is-visible');
