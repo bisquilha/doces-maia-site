@@ -132,13 +132,6 @@ html { scrollbar-color: var(--terracotta) var(--cream-deep); scrollbar-width: th
 }
 .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
 .btn:active { transform: translateY(0); }
-.btn-ghost {
-  --btn-bg: transparent;
-  --btn-fg: var(--choco);
-  box-shadow: none;
-  border: 1.5px solid rgba(58,36,22,.25);
-}
-.btn-ghost:hover { border-color: var(--terracotta); background: rgba(183,92,46,.06); }
 .btn-light {
   --btn-bg: var(--paper);
   --btn-fg: var(--choco);
@@ -177,8 +170,7 @@ html { scrollbar-color: var(--terracotta) var(--cream-deep); scrollbar-width: th
   text-decoration: none;
   transition: color var(--dur-md);
 }
-.nav.is-scrolled .nav-logo,
-.nav.theme-dark .nav-logo { color: var(--choco); }
+.nav.is-scrolled .nav-logo { color: var(--choco); }
 .nav-logo .logo-badge {
   width: 34px; height: 34px;
   border-radius: 50%;
