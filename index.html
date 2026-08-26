@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doces Maia — Aqui o amor se transforma em doçuras</title>
+<meta name="description" content="Confeitaria de delivery no Grajaú/Parque Cocaia, SP. Copos de doce, caixas-presente de morango com chocolate e doces para festas. Peça pelo WhatsApp, iFood, Keeta ou 99Food.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#sobre">Pular para o conteúdo</a>
+
+<!-- ============================= NAV ============================= -->
+<nav class="nav" id="nav">
+  <a class="nav-logo" href="#top">
+    <img class="logo-badge" src="assets/logo.jpg" alt="" width="34" height="34">
+    Doces Maia
+  </a>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#produtos">Produtos</a></li>
+    <li><a href="#pedir">Como pedir</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a class="btn" href="https://wa.me/5511930246636?text=Oi%2C%20Doces%20Maia!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20%F0%9F%92%9E" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.8-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 4 3.5.5.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</nav>
+
+<!-- ============================= HERO (scroll-cinema) ============================= -->
+<section class="sc-hero" id="top">
+  <div class="sc-sticky">
+    <video class="sc-video" id="sc-video" poster="assets/hero-poster.jpg" src="media/hero.mp4"
+           muted playsinline preload="auto"></video>
+    <div class="sc-scrim" aria-hidden="true"></div>
+
+    <div class="sc-loader" id="sc-loader">
+      <svg class="loader-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21s-6.7-4.3-9.6-8.4C.6 9.9 1.6 6.5 4.4 5.2c2-1 4.3-.4 5.6 1.3.6.8 1.5.8 2 0 1.3-1.7 3.6-2.3 5.6-1.3 2.8 1.3 3.8 4.7 2 7.4C18.7 16.7 12 21 12 21Z"/>
+      </svg>
+    </div>
+
+    <div class="sc-content">
+      <div class="sc-headline">
+        <h1>Aqui o amor<br>vira doçura.</h1>
+        <p>Copos de doce, caixas de morango com chocolate e muito carinho, direto da nossa cozinha pra sua casa.</p>
+        <div class="sc-ctas">
+          <a class="btn" href="https://doces-maia-1.goomer.app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Faça já seu pedido
+          </a>
+          <a class="btn btn-light" href="https://wa.me/5511930246636?text=Oi%2C%20Doces%20Maia!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20%F0%9F%92%9E" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="sc-footerbar" id="sc-footerbar">
+        <svg class="sc-heart" id="sc-heart" viewBox="0 0 24 24" aria-hidden="true">
+          <defs>
+            <clipPath id="heart-clip"><rect id="heart-clip-rect" x="0" y="24" width="24" height="24"/></clipPath>
+            <linearGradient id="heart-grad" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0" stop-color="var(--gold)"/>
+              <stop offset="1" stop-color="var(--rose)"/>
+            </linearGradient>
+          </defs>
+          <path d="M12 20.5s-7.5-4.8-10.5-9.3C-.3 7.7.8 3.8 4 2.4c2.4-1 4.9-.3 6.4 1.5.7.8 1.6.8 2.3 0C14.1 2.1 16.6 1.4 19 2.4c3.2 1.4 4.3 5.3 2.5 8.8C18.5 15.7 12 20.5 12 20.5Z"
+                fill="none" stroke="var(--cream)" stroke-width="1.4" stroke-linejoin="round"/>
+          <path id="sc-heart-fill" d="M12 20.5s-7.5-4.8-10.5-9.3C-.3 7.7.8 3.8 4 2.4c2.4-1 4.9-.3 6.4 1.5.7.8 1.6.8 2.3 0C14.1 2.1 16.6 1.4 19 2.4c3.2 1.4 4.3 5.3 2.5 8.8C18.5 15.7 12 20.5 12 20.5Z"
+                fill="url(#heart-grad)" clip-path="url(#heart-clip)"/>
+        </svg>
+        <div class="sc-progress"><div class="sc-progress-fill" id="sc-progress-fill"></div></div>
+        <div class="sc-scrollcue">
+          Role
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main id="conteudo">
+
+  <!-- ============================= SOBRE ============================= -->
+  <section class="sobre section-pad" id="sobre">
+    <div class="wrap sobre-grid">
+      <div class="sobre-copy reveal">
+        <h2 class="display" style="font-size: var(--text-3xl);">Feito à mão, pedido a pedido.</h2>
+        <p class="tagline">"Aqui o amor se transforma em doçuras."</p>
+        <p>Sem produção em massa. Delivery de verdade, feito no Grajaú.</p>
+      </div>
+      <div class="sobre-art reveal">
+        <video src="media/sobre.mp4" poster="assets/sobre-poster.jpg"
+               autoplay muted loop playsinline aria-hidden="true"></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= PRODUTOS ============================= -->
+  <section class="produtos section-pad" id="produtos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Três jeitos de matar vontade.</h2>
+        <p>Doce do dia a dia, presente e festa: pensados pra ocasiões diferentes.</p>
+      </div>
+      <div class="cup-intro reveal">
+        <h3>Dia a dia</h3>
+        <p>Fatias de bolo, tortas e cookies, montados camada por camada.</p>
+      </div>
+    </div>
+
+    <div class="cup-scene" id="cup-scene">
+      <div class="cup-sticky">
+        <video class="cup-video" id="cup-video" poster="assets/cup-poster.jpg" src="media/cup.mp4"
+               muted playsinline preload="auto"></video>
+        <div class="cup-loader" id="cup-loader">
+          <svg class="loader-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21s-6.7-4.3-9.6-8.4C.6 9.9 1.6 6.5 4.4 5.2c2-1 4.3-.4 5.6 1.3.6.8 1.5.8 2 0 1.3-1.7 3.6-2.3 5.6-1.3 2.8 1.3 3.8 4.7 2 7.4C18.7 16.7 12 21 12 21Z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="produtos-secundarios">
+        <article class="produto-mini reveal">
+          <h3>Caixas-presente</h3>
+          <p>Morango com chocolate, arrumado com carinho pra presentear.</p>
+        </article>
+
+        <article class="produto-mini reveal">
+          <h3>Eventos &amp; festas</h3>
+          <p>Barraca personalizada pro seu evento, do jeito Doces Maia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= COMO PEDIR ============================= -->
+  <section class="pedir section-pad" id="pedir">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>Faça já seu pedido.</h2>
+        <p>Pedido mínimo R$ 15,00 · Atendimento de segunda a sexta, 13h às 21h.</p>
+      </div>
+
+      <div class="pedir-grid">
+        <div class="pedir-principal reveal">
+          <div>
+            <h3>Peça agora</h3>
+            <p>Escolhe, monta o pedido e finaliza. Simples assim.</p>
+          </div>
+          <a class="btn btn-light" href="https://doces-maia-1.goomer.app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            Fazer pedido
+          </a>
+        </div>
+
+        <a class="pedir-app reveal" href="https://wa.me/5511930246636?text=Oi%2C%20Doces%20Maia!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20%F0%9F%92%9E" target="_blank" rel="noopener">
+          <svg class="app-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg>
+          <strong>WhatsApp</strong>
+          <span>(11) 93024-6636</span>
+        </a>
+        <a class="pedir-app reveal" href="https://bit.ly/docesmaia2026" target="_blank" rel="noopener">
+          <svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12h8M12 8v8"/></svg>
+          <strong>iFood</strong>
+          <span>abre nosso link de pedidos</span>
+        </a>
+        <a class="pedir-app reveal" href="https://bit.ly/docesmaia2026" target="_blank" rel="noopener">
+          <svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12h8M12 8v8"/></svg>
+          <strong>Keeta</strong>
+          <span>abre nosso link de pedidos</span>
+        </a>
+        <a class="pedir-app reveal" href="https://bit.ly/docesmaia2026" target="_blank" rel="noopener">
+          <svg class="app-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12h8M12 8v8"/></svg>
+          <strong>99Food</strong>
+          <span>abre nosso link de pedidos</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<!-- ============================= FOOTER (inclui localização) ============================= -->
+<footer id="localizacao">
+  <div class="wrap footer-grid">
+    <div class="footer-info">
+      <p><strong>Rua Matos de Carriço, Parque Cocaia</strong> — São Paulo, SP</p>
+      <p>Delivery seg. a sex., 13h às 21h · <a href="https://wa.me/5511930246636" target="_blank" rel="noopener">(11) 93024-6636</a> · <a href="https://www.instagram.com/docesmaia/" target="_blank" rel="noopener">@docesmaia</a></p>
+    </div>
+    <div class="footer-map">
+      <iframe title="Mapa — Doces Maia, Parque Cocaia" loading="lazy"
+        src="https://www.google.com/maps?q=Rua+Matos+de+Carri%C3%A7o,+Parque+Cocaia,+S%C3%A3o+Paulo+-+SP,+04850-110&output=embed"
+        allowfullscreen></iframe>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="footer-credit">Feito com
+      <svg class="footer-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.8-9.6-8.5C.6 9.4 1.6 6 4.4 4.7c2-.9 4.3-.3 5.6 1.3.6.8 1.5.8 2 0 1.3-1.6 3.6-2.2 5.6-1.3 2.8 1.3 3.8 4.7 2 7.8C19.5 16.2 12 21 12 21Z"/></svg>
+      em Grajaú
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
