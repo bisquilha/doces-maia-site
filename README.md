@@ -3,7 +3,7 @@
 Site vitrine da [Doces Maia](https://www.instagram.com/docesmaia/) — confeitaria de delivery
 no Grajaú/Parque Cocaia, São Paulo.
 
-**🔗 Ver ao vivo:** _(link do GitHub Pages, adicionado depois do primeiro deploy)_
+**🔗 Ver ao vivo:** https://bisquilha.github.io/doces-maia-site/
 
 ## Sobre o projeto
 
