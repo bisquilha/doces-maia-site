@@ -209,6 +209,12 @@ html { scrollbar-color: var(--terracotta) var(--cream-deep); scrollbar-width: th
   height: 480vh;
   background: var(--choco-deep);
 }
+@media (max-width: 699px) {
+  /* Rolar com o dedo cobre bem menos distância por gesto do que a rodinha
+     do mouse — a mesma altura em vh vira MUITO mais swipes no celular.
+     Encurta a "pista" de scroll só no mobile pra manter o ritmo parecido. */
+  .sc-hero { height: 300vh; }
+}
 .sc-sticky {
   position: sticky;
   top: 0;
@@ -399,6 +405,7 @@ section { position: relative; }
   position: relative;
   height: 300vh;
 }
+@media (max-width: 699px) { .cup-scene { height: 200vh; } }
 .cup-sticky {
   position: sticky;
   top: 14vh;
